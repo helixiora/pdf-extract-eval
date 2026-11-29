@@ -1,4 +1,4 @@
-FROM apache/tika:4.2.0-1-full
+FROM apache/tika:4.2.0-2-full
 
 USER root
 
